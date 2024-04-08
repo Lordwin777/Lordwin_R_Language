@@ -1,0 +1,29 @@
+Exp 6
+Post Lab
+
+1)
+Create user defined function which accept 2 argument as an integer from the user and return the sum of them
+
+2)
+Create a user defined function which will pass array as an argument {of a integer type} and return its average value
+
+3)
+Create a user defined function which accept 1 argument from the user and return if a number is odd or even
+
+4)
+Create a user defined function which accept 1 argument (integer type) and return the factorial of a given number
+
+5)
+Create a user defined function which accept 1 argument (of a integer type) and display that the number is a prime number or not
+
+6)
+WAF to count the simple interest
+
+7)
+WAF to generate the sqaure of an even number
+
+8)WAF to make a calculator 
+
+9)
+
+
