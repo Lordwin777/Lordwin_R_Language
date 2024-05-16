@@ -1,0 +1,6 @@
+data("crimtab")
+head(crimtab)
+tail(crimtab)
+nrow(crimtab)
+ncol(crimtab)
+summary(crimtab)
